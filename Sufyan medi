@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PillPal - Medicine Guide</title>
+<style>
+body{font-family:Arial;background:#f1f8f5;margin:0;color:#173b32}
+header{background:#176b5b;color:white;padding:35px 20px;text-align:center}
+.logo{font-size:35px;font-weight:bold}
+main{padding:20px;max-width:600px;margin:auto}
+input{padding:15px;width:65%;border:1px solid #ccc;border-radius:10px}
+button{padding:14px;background:#176b5b;color:white;border:0;border-radius:10px}
+.card{background:white;padding:20px;border-radius:15px;margin-top:20px}
+footer{text-align:center;padding:20px;color:#667}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">✚ PillPal</div>
+<h2>Your Personal Medicine Guide</h2>
+<p>Your Health, Our Priority</p>
+</header>
+<main>
+<h2>Welcome to PillPal!</h2>
+<p>Understand your medicines with confidence.</p>
+<input id="medicine" placeholder="Search medicine name">
+<button onclick="searchMedicine()">Search</button>
+<div class="card" id="result">
+<h3>Medicine Information</h3>
+<p>Search for medicine information here.</p>
+</div>
+<div class="card">
+<h3>Our Features</h3>
+<p>✓ Medicine information</p>
+<p>✓ Side effects and warnings</p>
+<p>✓ English and Urdu support (coming soon)</p>
+<p>✓ Free access</p>
+</div>
+<div class="card">
+<b>ADVERTISEMENT</b>
+<p>Advertising space</p>
+</div>
+<div class="card">
+<b>Important Safety Notice</b>
+<p>This app is for general information only. Always consult a pharmacist or doctor for medical advice.</p>
+</div>
+</main>
+<footer>© 2026 PillPal</footer>
+<script>
+function searchMedicine(){
+let name=document.getElementById("medicine").value;
+document.getElementById("result").innerHTML=
+"<h3>Medicine Search</h3><p>You searched for: "+name+"</p><p>Verified medicine information will be added after clinical review.</p>";
+}
+</script>
+</body>
+</html>
